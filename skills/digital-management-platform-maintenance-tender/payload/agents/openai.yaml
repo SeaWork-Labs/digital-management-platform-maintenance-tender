@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数字化管理平台维保招投标商机"
+display_name_en: "Digital Management Platform Maintenance Tenders"
+short_description: "数字化管理平台维保商机查询与公告原文核验"
+description: "查询数字化管理平台维保招投标线索，核验平台对象、数字化管理业务及维保范围，区分建设和硬件维护。"
+default_prompt: "使用 $digital-management-platform-maintenance-tender 查询数字化管理平台维保招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天数字化管理平台维保招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的数字化管理平台维保公告，整理服务范围、服务期限和资格要求。"
+- "分析数字化管理平台维保招中标情况，说明样本覆盖、维保范围与金额口径。"
+examples_en:
+- "Find recent digital management platform maintenance tenders, starting with page one and noting unverified details."
+- "Review my digital management platform maintenance notice for service scope, term and eligibility requirements."
+- "Analyze digital management platform maintenance tenders and awards, explaining sample coverage, maintenance scope and amount definitions."
+interface:
+  display_name: "数字化管理平台维保招投标商机"
+  short_description: "数字化管理平台维保商机查询与公告原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $digital-management-platform-maintenance-tender 查询数字化管理平台维保招投标商机，说明证据和待核验事项。"
